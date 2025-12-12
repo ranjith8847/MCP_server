@@ -1,6 +1,3 @@
-I have generated the `README.md` file with the content discussed above. You can download it below and place it in the root of your repository.
-
-````markdown:readme.md
 # FastMCP Server & LangChain Client Examples
 
 This repository demonstrates how to build and consume **Model Context Protocol (MCP)** servers using Python. It explores different transport mechanisms (HTTP and STDIO) and integrates with **LangChain** to enable LLMs to dynamically discover and use tools.
